@@ -5,7 +5,9 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "keywords": [
     "proxy"
@@ -25,5 +27,8 @@
   "bugs": {
     "url": "https://github.com/TerbiumOS/webOS/issues"
   },
-  "homepage": "https://github.com/TerbiumOS/webOS#readme"
+  "homepage": "https://github.com/TerbiumOS/webOS#readme",
+  "devDependencies": {
+    "wrangler": "^4.77.0"
+  }
 }
